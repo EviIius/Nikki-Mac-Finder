@@ -132,12 +132,12 @@ const QUICK_PILLS = [
 ];
 
 const CHIP_COLORS = {
-  'M5 Max': '#8b2635',
-  'M5 Pro': '#1f6347',
-  'M6': '#1b697c',
-  'M5': '#c76d19',
+  'M5 Max': '#881337',
+  'M5 Pro': '#c4366f',
+  'M6': '#2d6f85',
+  'M5': '#d97706',
   'M4': '#64748b',
-  'A18 Pro': '#8a8275',
+  'A18 Pro': '#9a8c94',
 };
 
 function fmtDate(iso) {
@@ -340,7 +340,7 @@ function renderPicks() {
   $('#holiday-context').innerHTML = `
     <h3>Holiday 2026 Buying Notes for Nikki</h3>
     <ul>
-      <li><b>Why avoid buying directly from Apple:</b> In June 2026 Apple raised MacBook MSRPs across the lineup. Right now Amazon, B&amp;H Photo, and Best Buy are slashing <b>$150 to $500+ off</b> those exact same factory-sealed MacBooks for December holiday sales.</li>
+      <li><b>Why avoid buying directly from Apple:</b> In June 2026 Apple raised MacBook MSRPs across the lineup. Right now Best Buy, Amazon, Expercom, and Abt Electronics are slashing <b>$150 to $500 off</b> those exact same factory-sealed MacBooks for December holiday sales.</li>
       <li><b>Why 24GB RAM + 1TB SSD is the sweet spot:</b> Apple solders RAM and storage permanently—neither can be upgraded later. Hunting footage in 4K (trail cams, GoPro, phone/camera) fills 512GB fast, and 24GB RAM keeps video editors + Microsoft Office + browser tabs silky smooth for 5+ years.</li>
       <li><b>Hidden perk of the MacBook Pro for hunting videos:</b> Every 14" and 16" MacBook Pro includes a <b>built-in SDXC card slot</b> (pop trail-cam or camera SD cards straight in without a dongle) and an <b>active cooling fan</b> so long video exports never slow down.</li>
       <li><b>Color trick saves extra cash:</b> Retailers frequently discount one finish (like Silver or Sky Blue) by $50–$150 more than Midnight or Space Black for the exact same specs. Each card shows the lowest-priced color automatically.</li>
@@ -789,7 +789,7 @@ function renderCompare() {
     const pairs = [
       ['mbp14-m6-24-1tb', 'mbp14-m5pro15-24-1tb', 'M6 (24GB/1TB) vs M5 Pro (24GB/1TB) — is Pro worth +$250?'],
       ['mba15-m5-24-1tb', 'mbp14-m6-24-1tb', '15" Air M5 (24GB) vs 14" Pro M6 (24GB) — big screen vs Pro screen + SD slot'],
-      ['mba15-m5-16-1tb', 'mba15-m5-24-1tb', '15" Air 16GB/1TB ($1,399) vs 24GB/1TB — is 24GB RAM worth the jump?'],
+      ['mba15-m5-16-1tb', 'mba15-m5-24-1tb', '15" Air 16GB/1TB ($1,399.99) vs 24GB/1TB ($1,799) — is 24GB RAM worth +$399?'],
       ['mbp14-m5pro15-24-1tb', 'mbp16-m5pro18-24-1tb', '14" M5 Pro vs 16" M5 Pro — portable vs giant timeline screen'],
     ].filter(([x, y]) => BYID[x] && BYID[y]);
 
@@ -888,7 +888,7 @@ function renderGuide() {
   $('#explainers').innerHTML = [
     [
       'Why we are skipping Apple.com',
-      'Apple hiked MacBook prices in June 2026 and almost never discounts its own store. Authorized retailers like Amazon, Best Buy, and B&H Photo sell the exact same brand-new, sealed Apple warranty MacBooks for $150 to $500 less.',
+      'Apple hiked MacBook prices in June 2026 and almost never discounts its own store. Authorized retailers like Best Buy, Amazon, Expercom, and Abt Electronics sell the exact same brand-new, sealed Apple warranty MacBooks for $150 to $500 less.',
       'deal',
     ],
     [

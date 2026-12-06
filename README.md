@@ -16,8 +16,8 @@ A mobile-first, GitHub Pages website built to help Nikki find the best brand-new
 
 ## How Prices Stay Updated
 
-- **Zero bot-blocking Python scrapers:** Prices are verified directly via live browser checks and daily December 2026 authorized-retailer trackers (Amazon, Best Buy, B&H Photo, Adorama, and Apple Store US as the MSRP reference).
-- **Automated 2-day refresh:** A scheduled task re-checks prices every two days, preserving unchanged offers while updating changed prices and appending new points to each configuration's price history chart, then commits and republishes to GitHub Pages.
+- **Zero bot-blocking Python scrapers & zero third-party trackers:** Every listing is verified directly via live browser checks against exact configuration product pages (Best Buy, Amazon M5 Air, Expercom, Abt Electronics, and Apple Store US as the MSRP reference). No blanket category links or unverified tracker prices are used.
+- **Automated 2-day refresh:** Re-check live prices every two days, preserving unchanged offers while updating changed prices and appending new points to each configuration's price history chart, then commit and republish to GitHub Pages.
 - **Brand-new only:** Open-box, refurbished, and third-party marketplace listings are excluded.
 
 ## Run Locally & Verify

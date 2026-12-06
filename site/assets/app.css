@@ -1,25 +1,25 @@
-/* Nikki's MacBook Finder — mobile-first, warm ivory & pine palette, crisp spec-sheet hierarchy */
+/* Nikki's MacBook Finder — mobile-first, warm blush-ivory & rose-pink palette, crisp spec-sheet hierarchy */
 :root {
-  --bg: #f6f5f1;
+  --bg: #faf6f7;
   --surface: #ffffff;
-  --surface-2: #f1efe9;
-  --ink: #171a1c;
-  --muted: #586066;
-  --line: #e2dfd7;
-  --accent: #1f6347;
+  --surface-2: #f5edf0;
+  --ink: #1c1619;
+  --muted: #665860;
+  --line: #e8dce1;
+  --accent: #c4366f;
   --accent-ink: #ffffff;
-  --accent-soft: #dff1e8;
-  --deal: #b45309;
-  --deal-soft: #fef0d9;
-  --cool: #1b697c;
-  --cool-soft: #dcf0f4;
-  --good: #1e7a48;
-  --good-soft: #ddf3e6;
+  --accent-soft: #fbe5ee;
+  --deal: #a84863;
+  --deal-soft: #fdebf0;
+  --cool: #2d6f85;
+  --cool-soft: #dff1f6;
+  --good: #1f7a4c;
+  --good-soft: #def3e7;
   --warn: #a36800;
-  --warn-soft: #fbeef0;
+  --warn-soft: #fdf1d9;
   --bad: #b53420;
   --bad-soft: #fbe2dd;
-  --shadow: 0 1px 2px rgba(23, 26, 28, 0.05), 0 6px 20px rgba(23, 26, 28, 0.05);
+  --shadow: 0 1px 2px rgba(28, 22, 25, 0.05), 0 6px 20px rgba(196, 54, 111, 0.06);
   --radius: 12px;
   --font-display: "Archivo", "Arial Narrow", system-ui, sans-serif;
   --font-body: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
@@ -29,19 +29,19 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #101214;
-    --surface: #171a1e;
-    --surface-2: #1e2329;
-    --ink: #edf0f2;
-    --muted: #9aa3ab;
-    --line: #2b3138;
-    --accent: #4ac28d;
-    --accent-ink: #072015;
-    --accent-soft: #133627;
-    --deal: #f2a94b;
-    --deal-soft: #3a2a12;
-    --cool: #5cc0d6;
-    --cool-soft: #15353d;
+    --bg: #131012;
+    --surface: #1b1619;
+    --surface-2: #241d21;
+    --ink: #f3edf0;
+    --muted: #b09fa8;
+    --line: #362a31;
+    --accent: #f076a6;
+    --accent-ink: #240914;
+    --accent-soft: #3d1828;
+    --deal: #f59bb8;
+    --deal-soft: #3d1c29;
+    --cool: #68c4dc;
+    --cool-soft: #15343d;
     --good: #4cc584;
     --good-soft: #133524;
     --warn: #eab349;
@@ -54,19 +54,19 @@
 }
 
 :root[data-theme="dark"] {
-  --bg: #101214;
-  --surface: #171a1e;
-  --surface-2: #1e2329;
-  --ink: #edf0f2;
-  --muted: #9aa3ab;
-  --line: #2b3138;
-  --accent: #4ac28d;
-  --accent-ink: #072015;
-  --accent-soft: #133627;
-  --deal: #f2a94b;
-  --deal-soft: #3a2a12;
-  --cool: #5cc0d6;
-  --cool-soft: #15353d;
+  --bg: #131012;
+  --surface: #1b1619;
+  --surface-2: #241d21;
+  --ink: #f3edf0;
+  --muted: #b09fa8;
+  --line: #362a31;
+  --accent: #f076a6;
+  --accent-ink: #240914;
+  --accent-soft: #3d1828;
+  --deal: #f59bb8;
+  --deal-soft: #3d1c29;
+  --cool: #68c4dc;
+  --cool-soft: #15343d;
   --good: #4cc584;
   --good-soft: #133524;
   --warn: #eab349;
@@ -434,7 +434,7 @@ fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; }
 }
 .lcard.rank-1 {
   border-color: var(--accent);
-  box-shadow: 0 2px 6px rgba(31, 99, 71, 0.12), 0 10px 26px rgba(23, 26, 28, 0.07);
+  box-shadow: 0 2px 6px rgba(196, 54, 111, 0.14), 0 10px 26px rgba(28, 22, 25, 0.07);
 }
 .lcard-head { display: flex; justify-content: space-between; gap: 10px; align-items: start; }
 .lcard-title {

@@ -1,0 +1,2171 @@
+{
+  "generated_at": "2026-12-06T22:45:00Z",
+  "prices_as_of": "2026-12-06T22:44:00Z",
+  "scrape": {
+    "mode": "browser-live",
+    "method": "Live browser verification (Best Buy, Apple Store US, Amazon Air search) + Dec 6 MacPrices/MacRumors cross-checks for B&H & Amazon Pro ASINs",
+    "schedule": "Every 2 days"
+  },
+  "retailers_tracked": [
+    "Amazon",
+    "Best Buy",
+    "B&H Photo",
+    "Adorama",
+    "Apple Store"
+  ],
+  "retailer_status": [
+    {
+      "name": "Best Buy",
+      "status": "live",
+      "badge": "Live Verified Dec 6",
+      "note": "29 brand-new in-stock MacBooks sold & shipped by Best Buy scraped live in browser (Cyber Week deals active)."
+    },
+    {
+      "name": "Apple Store US",
+      "status": "live",
+      "badge": "Live MSRP Baseline",
+      "note": "Official December 2026 US MSRP and direct configurator URLs verified live on apple.com."
+    },
+    {
+      "name": "Amazon",
+      "status": "live",
+      "badge": "Live + Dec 6 Tracker",
+      "note": "16 M5 MacBook Air SKUs verified live on Amazon search; MacBook Pro & Neo ASINs cross-verified via Dec 5–6 MacPrices/MacRumors trackers after Amazon restricted automated Pro searches."
+    },
+    {
+      "name": "B&H Photo & Adorama",
+      "status": "tracker",
+      "badge": "Dec 6 Deal Tracker",
+      "note": "B&H Photo triggered Cloudflare bot check in browser; current holiday pricing & in-cart coupons sourced from Dec 5–6 MacPrices/MacRumors daily audits."
+    },
+    {
+      "name": "Micro Center, Target, Walmart, Costco",
+      "status": "blocked",
+      "badge": "Bot Check / Unavailable",
+      "note": "Micro Center, Target, and Walmart triggered bot-verification challenges (respected without bypass); Costco's online MacBook grid returned 0 product tiles."
+    }
+  ],
+  "macbooks": [
+    {
+      "id": "mbp14-m6-24-1tb",
+      "name": "14\" MacBook Pro (M6)",
+      "short_label": "14\" Pro M6",
+      "lineup": "MacBook Pro",
+      "year": 2026,
+      "editorial_badge": "Sweet Spot Pick",
+      "chip_key": "M6 (12-core)",
+      "chip_family": "M6",
+      "ram_gb": 24,
+      "storage_gb": 1000,
+      "apple_msrp": 2199,
+      "best_color": "Silver / Space Black",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 14.2,
+        "panel": "Liquid Retina XDR",
+        "res": "3024×1964",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 1600,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 4",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 72.4,
+      "battery_video_h": 24,
+      "battery_web_h": 16,
+      "weight_lb": 3.4,
+      "thickness_in": 0.61,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "Brand-new Late 2026 2nm M6 chip — fastest single-core of any Mac for snappy Office & macOS",
+        "24GB RAM unlocks 170GB/s memory bandwidth (vs 153GB/s on 16GB) + roomy 1TB SSD",
+        "Built-in SDXC card slot for hunting trail/action cameras + active cooling fan",
+        "24-hour battery life and 120Hz Mini-LED XDR screen"
+      ],
+      "cons": [
+        "Thunderbolt 4 ports instead of Thunderbolt 5 on M5 Pro",
+        "14.2\" screen is smaller than the 15\" Air or 16\" Pro"
+      ],
+      "offers": [
+        {
+          "retailer": "bh",
+          "retailer_name": "B&H Photo",
+          "price": 1929,
+          "color": "Silver",
+          "in_stock": true,
+          "coupon_note": "Includes $20 in-cart coupon ($1,949 Space Black w/ $100 coupon)",
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Dec 5–6 MacPrices/MacRumors verified holiday deal (free 1–2 day US shipping)",
+          "url": "https://www.bhphotovideo.com/c/buy/macbook-pro/ci/29069"
+        },
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 1949,
+          "color": "Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $250 off Apple MSRP ($2,049 in Space Black)",
+          "url": "https://www.amazon.com/dp/B0HPGQYZYC"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 2049,
+          "color": "Space Black",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "Cyber Week Deal (Save $150) — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m6-chip-with-12-core-cpu-and-12-core-gpu-24gb-memory-1tb-ssd-space-black/JJGCQYKX3Q"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 2199,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP ($1,999 base + $200 24GB RAM upgrade)",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-16gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 1929]
+      ]
+    },
+    {
+      "id": "mbp14-m5pro15-24-1tb",
+      "name": "14\" MacBook Pro (M5 Pro 15-Core)",
+      "short_label": "14\" Pro M5 Pro",
+      "lineup": "MacBook Pro",
+      "year": 2026,
+      "editorial_badge": "Top Video Value",
+      "chip_key": "M5 Pro (15-core)",
+      "chip_family": "M5 Pro",
+      "ram_gb": 24,
+      "storage_gb": 1000,
+      "apple_msrp": 2499,
+      "best_color": "Space Black",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 14.2,
+        "panel": "Liquid Retina XDR",
+        "res": "3024×1964",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 1600,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 5",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 72.4,
+      "battery_video_h": 22,
+      "battery_web_h": 14,
+      "weight_lb": 3.5,
+      "thickness_in": 0.61,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "$300 off Apple MSRP — big jump to 15-core CPU, 16-core GPU, and 307GB/s bandwidth",
+        "24GB RAM + 1TB SSD standard with dual-fan active cooling for long 4K hunting video exports",
+        "Built-in SDXC card slot + HDMI + three 120Gb/s Thunderbolt 5 ports"
+      ],
+      "cons": [
+        "Slightly shorter battery life than M6 (22h vs 24h video)",
+        "Costs ~$250–$270 more than the 24GB/1TB M6 Pro"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 2199,
+          "color": "Space Black",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $300 off Apple MSRP ($2,199.99 Silver)",
+          "url": "https://www.amazon.com/dp/B0GR1JK9W3"
+        },
+        {
+          "retailer": "bh",
+          "retailer_name": "B&H Photo",
+          "price": 2199,
+          "color": "Space Black",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Matches Amazon at $300 off ($2,299 Silver), free 1–2 day shipping",
+          "url": "https://www.bhphotovideo.com/c/buy/macbook-pro/ci/29069"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 2299,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "Cyber Week Deal (Save $200) — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m5-pro-chip-with-15-core-cpu-and-16-core-gpu-24gb-memory-1tb-ssd-space-black/JJGCQLZV5J"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 2499,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m5-pro-chip-15-core-cpu-16-core-gpu-24gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 2199]
+      ]
+    },
+    {
+      "id": "mba15-m5-16-1tb",
+      "name": "15\" MacBook Air (M5)",
+      "short_label": "15\" Air M5",
+      "lineup": "MacBook Air",
+      "year": 2026,
+      "editorial_badge": "Best Under $1,500",
+      "chip_key": "M5 (10-core GPU)",
+      "chip_family": "M5",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "apple_msrp": 1799,
+      "best_color": "Midnight / Silver / Sky Blue",
+      "active_cooling": false,
+      "touch_id": true,
+      "display": {
+        "size": 15.3,
+        "panel": "Liquid Retina",
+        "res": "2880×1864",
+        "hz": 60,
+        "nits": 500,
+        "peak_nits": 500,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "2× Thunderbolt 4",
+        "hdmi": false,
+        "sdxc": false,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 66.5,
+      "battery_video_h": 18,
+      "battery_web_h": 15,
+      "weight_lb": 3.3,
+      "thickness_in": 0.45,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "Massive $399–$400 off Apple MSRP (22% discount!) for a roomy 15.3\" display + 1TB SSD",
+        "Featherlight 3.3 lb aluminum body with 6 speakers and silent fanless operation",
+        "10-core GPU M5 chip with full hardware ProRes/HEVC Media Engine handles casual 4K hunting edits easily"
+      ],
+      "cons": [
+        "16GB RAM cannot be upgraded later",
+        "No built-in SD card slot or cooling fan (needs a $12 USB-C SD reader)"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 1399.99,
+          "color": "Sky Blue",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:30:00Z",
+          "note": "Verified live on Amazon search ($399 off Apple MSRP; arrives Dec 11–12)",
+          "url": "https://www.amazon.com/dp/B0GR1FC74S"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 1599,
+          "color": "Starlight / Sky Blue / Silver / Midnight",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "Save $200 — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-air-15-inch-laptop-m5-chip-with-10-core-cpu-and-10-core-gpu-16gb-memory-1tb-ssd-starlight/JJGCQLK6ZH"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 1799,
+          "color": "All 4 finishes",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-air/15-inch-sky-blue-m5-chip-10-core-cpu-10-core-gpu-16gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 1399.99]
+      ]
+    },
+    {
+      "id": "mba15-m5-24-1tb",
+      "name": "15\" MacBook Air (M5)",
+      "short_label": "15\" Air M5",
+      "lineup": "MacBook Air",
+      "year": 2026,
+      "editorial_badge": "Best Big-Screen Air",
+      "chip_key": "M5 (10-core GPU)",
+      "chip_family": "M5",
+      "ram_gb": 24,
+      "storage_gb": 1000,
+      "apple_msrp": 1999,
+      "best_color": "Midnight / Sky Blue / Starlight / Silver",
+      "active_cooling": false,
+      "touch_id": true,
+      "display": {
+        "size": 15.3,
+        "panel": "Liquid Retina",
+        "res": "2880×1864",
+        "hz": 60,
+        "nits": 500,
+        "peak_nits": 500,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "2× Thunderbolt 4",
+        "hdmi": false,
+        "sdxc": false,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 66.5,
+      "battery_video_h": 18,
+      "battery_web_h": 15,
+      "weight_lb": 3.3,
+      "thickness_in": 0.45,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "Upgraded 24GB unified RAM + 1TB SSD in a slim, comfortable 15.3\" 3.3 lb laptop",
+        "$200 off Apple MSRP live at both Amazon and Best Buy",
+        "Great for couch/desk Microsoft Office comfort plus smooth 4K hunting video timelines"
+      ],
+      "cons": [
+        "Only ~$130–$150 less than the 14\" M6 MacBook Pro 24GB/1TB which adds a 120Hz XDR screen, fan, and SD card slot",
+        "60Hz screen and no built-in SD card slot"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 1799,
+          "color": "Midnight / Sky Blue / Starlight",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:30:00Z",
+          "note": "Verified live on Amazon search ($200 off Apple MSRP; arrives Dec 10–14)",
+          "url": "https://www.amazon.com/dp/B0GR1RWSMF"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 1799,
+          "color": "Midnight / Silver / Starlight / Sky Blue",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "Save $200 — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-air-15-inch-laptop-m5-chip-with-10-core-cpu-and-10-core-gpu-24gb-memory-1tb-ssd-midnight/JJGCQLKHZ5"
+        },
+        {
+          "retailer": "bh",
+          "retailer_name": "B&H Photo",
+          "price": 1887,
+          "color": "Sky Blue",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $112 ($1,899 Midnight)",
+          "url": "https://www.bhphotovideo.com/c/buy/apple-macbook-air-15/ci/56582"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 1999,
+          "color": "All 4 finishes",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP ($1,799 + $200 24GB RAM)",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-air/15-inch-sky-blue-m5-chip-10-core-cpu-10-core-gpu-16gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 1799]
+      ]
+    },
+    {
+      "id": "mbp14-m6-16-1tb",
+      "name": "14\" MacBook Pro (M6)",
+      "short_label": "14\" Pro M6",
+      "lineup": "MacBook Pro",
+      "year": 2026,
+      "chip_key": "M6 (12-core)",
+      "chip_family": "M6",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "apple_msrp": 1999,
+      "best_color": "Space Black / Silver",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 14.2,
+        "panel": "Liquid Retina XDR",
+        "res": "3024×1964",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 1600,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 4",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 72.4,
+      "battery_video_h": 24,
+      "battery_web_h": 16,
+      "weight_lb": 3.4,
+      "thickness_in": 0.61,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "$250 off Apple MSRP — cheapest way into the brand-new 2nm M6 chip + 120Hz XDR screen + SD card slot",
+        "1TB SSD included standard plus 24-hour battery life",
+        "Active cooling fan handles 4K hunting video exports smoothly"
+      ],
+      "cons": [
+        "16GB RAM (stepping up to 24GB for ~$180–$200 more adds 50% more RAM + higher 170GB/s memory bandwidth)"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 1749,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Matches Black Friday all-time low ($250 off Apple MSRP)",
+          "url": "https://www.amazon.com/dp/B0HPGSTXXX"
+        },
+        {
+          "retailer": "bh",
+          "retailer_name": "B&H Photo",
+          "price": 1749,
+          "color": "Space Black",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "$250 off Space Black with free 1–2 day shipping",
+          "url": "https://www.bhphotovideo.com/c/buy/macbook-pro/ci/29069"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 1849,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "Cyber Week Deal (Save $150) — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m6-chip-with-12-core-cpu-and-12-core-gpu-16gb-memory-1tb-ssd-space-black/JJGCQYK2SH"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 1999,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-16gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 1749]
+      ]
+    },
+    {
+      "id": "mbp14-m6-32-1tb",
+      "name": "14\" MacBook Pro (M6)",
+      "short_label": "14\" Pro M6",
+      "lineup": "MacBook Pro",
+      "year": 2026,
+      "chip_key": "M6 (12-core)",
+      "chip_family": "M6",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "apple_msrp": 2399,
+      "best_color": "Silver / Space Black",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 14.2,
+        "panel": "Liquid Retina XDR",
+        "res": "3024×1964",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 1600,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 4",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 72.4,
+      "battery_video_h": 24,
+      "battery_web_h": 16,
+      "weight_lb": 3.4,
+      "thickness_in": 0.61,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "Huge 32GB unified RAM with 2nm M6 efficiency and 24-hour battery",
+        "Built-in SDXC slot, HDMI, and 120Hz Mini-LED XDR screen"
+      ],
+      "cons": [
+        "Hardly discounted right now ($2,389) — the faster 14\" M5 Pro 24GB/1TB is actually $190 CHEAPER at $2,199!"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 2389,
+          "color": "Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "$10 off MSRP ($2,399 Space Black)",
+          "url": "https://www.amazon.com/dp/B0HPGQMBLD"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 2399,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "In stock at MSRP — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m6-chip-with-12-core-cpu-and-12-core-gpu-32gb-memory-1tb-ssd-space-black/JJGCQYKXVS"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 2399,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-16gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 2389]
+      ]
+    },
+    {
+      "id": "mba13-m5-16-512",
+      "name": "13\" MacBook Air (M5)",
+      "short_label": "13\" Air M5",
+      "lineup": "MacBook Air",
+      "year": 2026,
+      "editorial_badge": "Best Budget M5",
+      "chip_key": "M5 (8-core GPU)",
+      "chip_family": "M5",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "apple_msrp": 1299,
+      "best_color": "Midnight",
+      "active_cooling": false,
+      "touch_id": true,
+      "display": {
+        "size": 13.6,
+        "panel": "Liquid Retina",
+        "res": "2560×1664",
+        "hz": 60,
+        "nits": 500,
+        "peak_nits": 500,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "2× Thunderbolt 4",
+        "hdmi": false,
+        "sdxc": false,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 53.8,
+      "battery_video_h": 18,
+      "battery_web_h": 15,
+      "weight_lb": 2.7,
+      "thickness_in": 0.44,
+      "speakers": 4,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "$250 off Apple MSRP at Amazon ($1,049 Midnight) — ultra-portable 2.7 lb everyday Mac",
+        "16GB RAM + 512GB SSD now standard on M5 Air with Wi-Fi 7",
+        "Silent fanless design and all-day battery"
+      ],
+      "cons": [
+        "13.6\" screen feels cramped for video editing timelines",
+        "512GB SSD fills up quickly with 4K hunting footage; no SD card slot"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 1049,
+          "color": "Midnight",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:30:00Z",
+          "note": "Verified live on Amazon search ($250 off; Sky Blue & Silver $1,099; arrives Dec 10–11)",
+          "url": "https://www.amazon.com/dp/B0GR1JTFP8"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 1099,
+          "color": "Midnight / Sky Blue",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "Save $200 — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-air-13-inch-laptop-m5-chip-with-10-core-cpu-and-8-core-gpu-16gb-memory-512gb-ssd-midnight/JJGCQLKXL7"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 1299,
+          "color": "All 4 finishes",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-air/13-inch-sky-blue-m5-chip-10-core-cpu-8-core-gpu-16gb-memory-512gb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 1049]
+      ]
+    },
+    {
+      "id": "mba13-m5-16-1tb",
+      "name": "13\" MacBook Air (M5)",
+      "short_label": "13\" Air M5",
+      "lineup": "MacBook Air",
+      "year": 2026,
+      "editorial_badge": "Deepest % Off",
+      "chip_key": "M5 (10-core GPU)",
+      "chip_family": "M5",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "apple_msrp": 1599,
+      "best_color": "Midnight",
+      "active_cooling": false,
+      "touch_id": true,
+      "display": {
+        "size": 13.6,
+        "panel": "Liquid Retina",
+        "res": "2560×1664",
+        "hz": 60,
+        "nits": 500,
+        "peak_nits": 500,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "2× Thunderbolt 4",
+        "hdmi": false,
+        "sdxc": false,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 53.8,
+      "battery_video_h": 18,
+      "battery_web_h": 15,
+      "weight_lb": 2.7,
+      "thickness_in": 0.44,
+      "speakers": 4,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "Huge $399 off Apple MSRP (25% off!) — 1TB SSD + upgraded 10-core GPU for $1,199.99",
+        "Super light 2.7 lb travel-friendly design"
+      ],
+      "cons": [
+        "Note Amazon Midnight shipping estimate is Dec 20–30 (tight for Christmas — Best Buy $1,399 is faster)",
+        "13.6\" display and 16GB RAM limit heavier editing"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 1199.99,
+          "color": "Midnight",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:30:00Z",
+          "note": "Verified live on Amazon search ($399 off; check delivery date Dec 20–30; Starlight $1,399 arrives Dec 12)",
+          "url": "https://www.amazon.com/dp/B0GR1FSY63"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 1399,
+          "color": "Midnight / Sky Blue / Silver / Starlight",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "Save $200 — in stock for fast pickup/delivery",
+          "url": "https://www.bestbuy.com/product/apple-macbook-air-13-inch-laptop-m5-chip-with-10-core-cpu-and-10-core-gpu-16gb-memory-1tb-ssd-midnight/JJGCQLK3C7"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 1599,
+          "color": "All 4 finishes",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-air/13-inch-sky-blue-m5-chip-10-core-cpu-10-core-gpu-16gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 1199.99]
+      ]
+    },
+    {
+      "id": "mba13-m5-24-1tb",
+      "name": "13\" MacBook Air (M5)",
+      "short_label": "13\" Air M5",
+      "lineup": "MacBook Air",
+      "year": 2026,
+      "chip_key": "M5 (10-core GPU)",
+      "chip_family": "M5",
+      "ram_gb": 24,
+      "storage_gb": 1000,
+      "apple_msrp": 1799,
+      "best_color": "Midnight / Silver / Starlight",
+      "active_cooling": false,
+      "touch_id": true,
+      "display": {
+        "size": 13.6,
+        "panel": "Liquid Retina",
+        "res": "2560×1664",
+        "hz": 60,
+        "nits": 500,
+        "peak_nits": 500,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "2× Thunderbolt 4",
+        "hdmi": false,
+        "sdxc": false,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 53.8,
+      "battery_video_h": 18,
+      "battery_web_h": 15,
+      "weight_lb": 2.7,
+      "thickness_in": 0.44,
+      "speakers": 4,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "Cheapest brand-new 24GB RAM + 1TB SSD MacBook right now ($1,599 at both Amazon & Best Buy)",
+        "Ultra-light 2.7 lb chassis with strong M5 10-core GPU"
+      ],
+      "cons": [
+        "No SD card slot or cooling fan; 13.6\" display is smaller than the 15\" Air ($1,799) or 14\" M6 Pro ($1,929–$1,949)"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 1599,
+          "color": "Midnight / Silver / Starlight",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:30:00Z",
+          "note": "Verified live on Amazon search ($200 off; arrives Dec 11–14)",
+          "url": "https://www.amazon.com/dp/B0GR1BY1SZ"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 1599,
+          "color": "Midnight / Starlight / Sky Blue / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "Cyber Week Deal (Save $200) — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-air-13-inch-laptop-m5-chip-with-10-core-cpu-and-10-core-gpu-24gb-memory-1tb-ssd-midnight/JJGCQLK3Z4"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 1799,
+          "color": "All 4 finishes",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-air/13-inch-sky-blue-m5-chip-10-core-cpu-10-core-gpu-16gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 1599]
+      ]
+    },
+    {
+      "id": "mba15-m5-16-512",
+      "name": "15\" MacBook Air (M5)",
+      "short_label": "15\" Air M5",
+      "lineup": "MacBook Air",
+      "year": 2026,
+      "chip_key": "M5 (10-core GPU)",
+      "chip_family": "M5",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "apple_msrp": 1499,
+      "best_color": "All 4 finishes",
+      "active_cooling": false,
+      "touch_id": true,
+      "display": {
+        "size": 15.3,
+        "panel": "Liquid Retina",
+        "res": "2880×1864",
+        "hz": 60,
+        "nits": 500,
+        "peak_nits": 500,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "2× Thunderbolt 4",
+        "hdmi": false,
+        "sdxc": false,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 66.5,
+      "battery_video_h": 18,
+      "battery_web_h": 15,
+      "weight_lb": 3.3,
+      "thickness_in": 0.45,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "Roomy 15.3\" display + 6 speakers at $1,299 ($200 off Apple MSRP)",
+        "Fast shipping from both Amazon and Best Buy"
+      ],
+      "cons": [
+        "Only $100 less than the 1TB version on Amazon ($1,399.99) — spending the extra $100 to double storage to 1TB is a much better deal!"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 1299,
+          "color": "Midnight / Sky Blue / Starlight / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:30:00Z",
+          "note": "Verified live on Amazon search ($200 off; arrives Dec 10–11)",
+          "url": "https://www.amazon.com/dp/B0GR114BV7"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 1299,
+          "color": "Midnight / Silver / Starlight / Sky Blue",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "Cyber Week Deal (Save $200) — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-air-15-inch-laptop-m5-chip-with-10-core-cpu-and-10-core-gpu-16gb-memory-512gb-ssd-midnight/JJGCQLKQL9"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 1499,
+          "color": "All 4 finishes",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-air/15-inch-sky-blue-m5-chip-10-core-cpu-10-core-gpu-16gb-memory-512gb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 1299]
+      ]
+    },
+    {
+      "id": "mbp14-m5-16-1tb",
+      "name": "14\" MacBook Pro (M5, Late 2025)",
+      "short_label": "14\" Pro M5",
+      "lineup": "MacBook Pro",
+      "year": 2025,
+      "chip_key": "M5 (10-core GPU)",
+      "chip_family": "M5",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "apple_msrp": 1999,
+      "best_color": "Space Black",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 14.2,
+        "panel": "Liquid Retina XDR",
+        "res": "3024×1964",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 1600,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 4",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 6E · Bluetooth 5.3",
+      "battery_wh": 72.4,
+      "battery_video_h": 24,
+      "battery_web_h": 16,
+      "weight_lb": 3.4,
+      "thickness_in": 0.61,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "120Hz Mini-LED XDR screen, SD card slot, and active fan cooling",
+        "In stock at Best Buy and B&H Photo"
+      ],
+      "cons": [
+        "Same exact price ($1,749–$1,849) as the newer, faster Late-2026 M6 model — buy the M6 instead!"
+      ],
+      "offers": [
+        {
+          "retailer": "bh",
+          "retailer_name": "B&H Photo",
+          "price": 1749,
+          "color": "Space Black",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Same price as newer M6 — choose M6 instead",
+          "url": "https://www.bhphotovideo.com/c/buy/macbook-pro/ci/29069"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 1849,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "Cyber Week Deal (Save $150) — same price as M6 at Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m5-chip-with-10-core-cpu-and-10-core-gpu-16gb-memory-1tb-ssd-space-black/JJGCQL8L2P"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 1749]
+      ]
+    },
+    {
+      "id": "mbp14-m5-24-1tb",
+      "name": "14\" MacBook Pro (M5, Late 2025)",
+      "short_label": "14\" Pro M5",
+      "lineup": "MacBook Pro",
+      "year": 2025,
+      "chip_key": "M5 (10-core GPU)",
+      "chip_family": "M5",
+      "ram_gb": 24,
+      "storage_gb": 1000,
+      "apple_msrp": 2199,
+      "best_color": "Silver",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 14.2,
+        "panel": "Liquid Retina XDR",
+        "res": "3024×1964",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 1600,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 4",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 6E · Bluetooth 5.3",
+      "battery_wh": 72.4,
+      "battery_video_h": 24,
+      "battery_web_h": 16,
+      "weight_lb": 3.4,
+      "thickness_in": 0.61,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "$400 off original MSRP ($1,799 in Silver) for 24GB RAM, 1TB SSD, 120Hz XDR screen, fan, and SD card slot",
+        "Saves ~$130–$150 vs the M6 24GB/1TB while keeping all Pro hardware perks"
+      ],
+      "cons": [
+        "Previous-gen M5 chip and Wi-Fi 6E instead of 2nm M6 + Wi-Fi 7",
+        "At Best Buy ($2,049), it costs the same as the newer M6 ($2,049)"
+      ],
+      "offers": [
+        {
+          "retailer": "bh",
+          "retailer_name": "B&H Photo",
+          "price": 1799,
+          "color": "Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Clearance $400 off original $2,199 MSRP",
+          "url": "https://www.bhphotovideo.com/c/buy/macbook-pro/ci/29069"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 2049,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "Cyber Week Deal (Save $150) — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m5-chip-with-10-core-cpu-and-10-core-gpu-24gb-memory-1tb-ssd-space-black/JJGCQL8L5Y"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 1799]
+      ]
+    },
+    {
+      "id": "mbp14-m5pro15-24-2tb",
+      "name": "14\" MacBook Pro (M5 Pro 15-Core)",
+      "short_label": "14\" Pro M5 Pro",
+      "lineup": "MacBook Pro",
+      "year": 2026,
+      "editorial_badge": "$400 Off · 2TB SSD",
+      "chip_key": "M5 Pro (15-core)",
+      "chip_family": "M5 Pro",
+      "ram_gb": 24,
+      "storage_gb": 2000,
+      "apple_msrp": 2999,
+      "best_color": "Space Black / Silver",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 14.2,
+        "panel": "Liquid Retina XDR",
+        "res": "3024×1964",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 1600,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 5",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 72.4,
+      "battery_video_h": 22,
+      "battery_web_h": 14,
+      "weight_lb": 3.5,
+      "thickness_in": 0.61,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "Massive $400 off Apple MSRP at Amazon, Best Buy, and B&H Photo",
+        "2TB internal SSD stores years of raw 4K hunting footage without external drives",
+        "M5 Pro 307GB/s bandwidth + SDXC slot + Thunderbolt 5"
+      ],
+      "cons": [
+        "Over $2,500 — an external 2TB USB-C SSD costs ~$140 if you'd rather buy the 1TB model at $2,199"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 2599,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $400 off Apple MSRP",
+          "url": "https://www.amazon.com/dp/B0GR1BDHX6"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 2599,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "Cyber Week Deal (Save $400) — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m5-pro-chip-with-15-core-cpu-and-16-core-gpu-24gb-memory-2tb-ssd-space-black/JJGCQP3LY8"
+        },
+        {
+          "retailer": "bh",
+          "retailer_name": "B&H Photo",
+          "price": 2599,
+          "color": "Space Black",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $400 with free 1–2 day shipping",
+          "url": "https://www.bhphotovideo.com/c/buy/macbook-pro/ci/29069"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 2999,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m5-pro-chip-15-core-cpu-16-core-gpu-24gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 2599]
+      ]
+    },
+    {
+      "id": "mbp14-m5pro18-24-2tb",
+      "name": "14\" MacBook Pro (M5 Pro 18-Core)",
+      "short_label": "14\" Pro M5 Pro 18C",
+      "lineup": "MacBook Pro",
+      "year": 2026,
+      "editorial_badge": "$500 Off Apple",
+      "chip_key": "M5 Pro (18-core)",
+      "chip_family": "M5 Pro",
+      "ram_gb": 24,
+      "storage_gb": 2000,
+      "apple_msrp": 3199,
+      "best_color": "Silver",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 14.2,
+        "panel": "Liquid Retina XDR",
+        "res": "3024×1964",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 1600,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 5",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 72.4,
+      "battery_video_h": 22,
+      "battery_web_h": 14,
+      "weight_lb": 3.5,
+      "thickness_in": 0.61,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "Up to $500 off Apple MSRP — full 18-core CPU / 20-core GPU M5 Pro + 2TB SSD",
+        "Compact 14\" form factor with workstation-grade export speeds"
+      ],
+      "cons": [
+        "Same price as the 16\" M5 Pro 24GB/1TB ($2,699) — decide whether you prefer 2TB storage or a 16.2\" display"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 2698.55,
+          "color": "Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $500.45 off Apple MSRP ($2,799 Space Black)",
+          "url": "https://www.amazon.com/dp/B0GR1JBFZJ"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 2799,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "Cyber Week Deal (Save $400) — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m5-pro-chip-with-18-core-cpu-and-20-core-gpu-24gb-memory-2tb-ssd-space-black/JJGCQL47Q5"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 3199,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m5-pro-chip-18-core-cpu-20-core-gpu-24gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 2698.55]
+      ]
+    },
+    {
+      "id": "mbp16-m5pro18-24-1tb",
+      "name": "16\" MacBook Pro (M5 Pro 18-Core)",
+      "short_label": "16\" Pro M5 Pro",
+      "lineup": "MacBook Pro",
+      "year": 2026,
+      "editorial_badge": "Best 16\" Creator",
+      "chip_key": "M5 Pro (18-core)",
+      "chip_family": "M5 Pro",
+      "ram_gb": 24,
+      "storage_gb": 1000,
+      "apple_msrp": 2999,
+      "best_color": "Silver / Space Black",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 16.2,
+        "panel": "Liquid Retina XDR",
+        "res": "3456×2234",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 1600,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 5",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 100,
+      "battery_video_h": 24,
+      "battery_web_h": 17,
+      "weight_lb": 4.7,
+      "thickness_in": 0.66,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "$300 off Apple MSRP at Amazon and B&H Photo",
+        "Expansive 16.2\" 120Hz Mini-LED screen makes editing timelines and Microsoft spreadsheets effortless",
+        "Full 18-core M5 Pro, 100Wh battery (24h), best laptop speakers, and SDXC card slot"
+      ],
+      "cons": [
+        "Heavy at 4.7 lb — feels like a desktop replacement rather than a light couch laptop"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 2699,
+          "color": "Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $300 off Apple MSRP ($2,739 Space Black)",
+          "url": "https://www.amazon.com/dp/B0GR1DS3YP"
+        },
+        {
+          "retailer": "bh",
+          "retailer_name": "B&H Photo",
+          "price": 2699,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "coupon_note": "$40 coupon applied in cart ($2,739 listed)",
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $300 with free 1–2 day shipping",
+          "url": "https://www.bhphotovideo.com/c/buy/macbook-pro/ci/29069"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 2999,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "At MSRP — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-16-inch-laptop-m5-pro-chip-with-18-core-cpu-and-20-core-gpu-24gb-memory-1tb-ssd-space-black/JJGCQLZWR4"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 2999,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/16-inch-space-black-standard-display-apple-m5-pro-chip-18-core-cpu-20-core-gpu-24gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 2699]
+      ]
+    },
+    {
+      "id": "mbp16-m5pro18-48-1tb",
+      "name": "16\" MacBook Pro (M5 Pro 18-Core)",
+      "short_label": "16\" Pro M5 Pro 48GB",
+      "lineup": "MacBook Pro",
+      "year": 2026,
+      "chip_key": "M5 Pro (18-core)",
+      "chip_family": "M5 Pro",
+      "ram_gb": 48,
+      "storage_gb": 1000,
+      "apple_msrp": 3599,
+      "best_color": "Silver",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 16.2,
+        "panel": "Liquid Retina XDR",
+        "res": "3456×2234",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 1600,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 5",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 100,
+      "battery_video_h": 24,
+      "battery_web_h": 17,
+      "weight_lb": 4.7,
+      "thickness_in": 0.66,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "Massive 48GB unified memory never slows down regardless of how many apps/timelines are open",
+        "16.2\" 120Hz XDR display, 100Wh battery, and full port suite"
+      ],
+      "cons": [
+        "Very expensive ($3,559+) and heavy (4.7 lb) — 48GB RAM is overkill for casual hunting videos"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 3559.99,
+          "color": "Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $39 off MSRP (fluctuated down to $3,073.85 on Dec 5 — watch for drops)",
+          "url": "https://www.amazon.com/dp/B0GR11PFM2"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 3599,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "At MSRP — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-16-inch-laptop-m5-pro-chip-with-18-core-cpu-and-20-core-gpu-48gb-memory-1tb-ssd-space-black/JJGCQLZKLT"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 3599,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/16-inch-space-black-standard-display-apple-m5-pro-chip-18-core-cpu-20-core-gpu-24gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 3559.99]
+      ]
+    },
+    {
+      "id": "mbp14-m5max32-36-2tb",
+      "name": "14\" MacBook Pro (M5 Max 32-Core GPU)",
+      "short_label": "14\" Pro M5 Max",
+      "lineup": "MacBook Pro",
+      "year": 2026,
+      "editorial_badge": "$500 Off Apple",
+      "chip_key": "M5 Max (32-core GPU)",
+      "chip_family": "M5 Max",
+      "ram_gb": 36,
+      "storage_gb": 2000,
+      "apple_msrp": 4099,
+      "best_color": "Space Black / Silver",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 14.2,
+        "panel": "Liquid Retina XDR",
+        "res": "3024×1964",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 1600,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 5",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 72.4,
+      "battery_video_h": 21,
+      "battery_web_h": 13,
+      "weight_lb": 3.6,
+      "thickness_in": 0.61,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "$500 off Apple MSRP live at both Best Buy and Amazon",
+        "Dual video encode engines + 36GB RAM + 2TB SSD — Hollywood-grade editing power"
+      ],
+      "cons": [
+        "Major overkill at $3,599 for Office + hunting videos"
+      ],
+      "offers": [
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 3599,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "Cyber Week Deal (Save $500) — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m5-max-chip-with-18-core-cpu-and-32-core-gpu-36gb-memory-2tb-ssd-space-black/JJGCQL4JYS"
+        },
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 3599,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $500 off Apple MSRP",
+          "url": "https://www.amazon.com/dp/B0GR1C4TVV"
+        },
+        {
+          "retailer": "bh",
+          "retailer_name": "B&H Photo",
+          "price": 3799,
+          "color": "Space Black",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $300 with free 1–2 day shipping",
+          "url": "https://www.bhphotovideo.com/c/buy/macbook-pro/ci/29069"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 4099,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m5-max-chip-18-core-cpu-32-core-gpu-36gb-memory-2tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 3599]
+      ]
+    },
+    {
+      "id": "mbp16-m5max32-36-2tb",
+      "name": "16\" MacBook Pro (M5 Max 32-Core GPU)",
+      "short_label": "16\" Pro M5 Max",
+      "lineup": "MacBook Pro",
+      "year": 2026,
+      "chip_key": "M5 Max (32-core GPU)",
+      "chip_family": "M5 Max",
+      "ram_gb": 36,
+      "storage_gb": 2000,
+      "apple_msrp": 4399,
+      "best_color": "Space Black",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 16.2,
+        "panel": "Liquid Retina XDR",
+        "res": "3456×2234",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 1600,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 5",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 100,
+      "battery_video_h": 21,
+      "battery_web_h": 14,
+      "weight_lb": 4.7,
+      "thickness_in": 0.66,
+      "speakers": 6,
+      "camera": "12MP Center Stage",
+      "pros": [
+        "$385 off Apple MSRP at Amazon — huge 16.2\" canvas + 36GB RAM + 2TB SSD",
+        "Dual ProRes & video encode engines"
+      ],
+      "cons": [
+        "$4,000+ workstation pricing is far beyond what hunting videos require"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 4014.26,
+          "color": "Space Black",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $384.74 off Apple MSRP ($4,139.99 Silver)",
+          "url": "https://www.amazon.com/dp/B0GR1G1FY7"
+        },
+        {
+          "retailer": "bh",
+          "retailer_name": "B&H Photo",
+          "price": 4199,
+          "color": "Space Black",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $200 with free 1–2 day shipping",
+          "url": "https://www.bhphotovideo.com/c/buy/macbook-pro/ci/29069"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 4399,
+          "color": "Silver / Space Black",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "At MSRP — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-16-inch-laptop-m5-max-chip-with-18-core-cpu-and-32-core-gpu-36gb-memory-2tb-ssd-silver/JJGCQLZTC7"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 4399,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/16-inch-space-black-standard-display-apple-m5-max-chip-18-core-cpu-32-core-gpu-36gb-memory-2tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 4014.26]
+      ]
+    },
+    {
+      "id": "mbp14-proled-m5pro15-24-1tb",
+      "name": "14\" MacBook Pro PROLED Touch (M5 Pro)",
+      "short_label": "14\" PROLED M5 Pro",
+      "lineup": "MacBook Pro PROLED Touch",
+      "year": 2026,
+      "chip_key": "M5 Pro (15-core)",
+      "chip_family": "M5 Pro",
+      "ram_gb": 24,
+      "storage_gb": 1000,
+      "apple_msrp": 2899,
+      "best_color": "Space Black / Silver",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 14.2,
+        "panel": "PROLED XDR (Touch)",
+        "res": "3024×1986",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 2000,
+        "touch": true
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 5",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 72.4,
+      "battery_video_h": 22,
+      "battery_web_h": 14,
+      "weight_lb": 3.0,
+      "thickness_in": 0.59,
+      "speakers": 6,
+      "camera": "12MP Center Stage (Dynamic Island)",
+      "pros": [
+        "Brand-new Oct 2026 tandem-OLED touchscreen (2,000 nits peak) + half-pound lighter at 3.0 lb",
+        "Same 15-core M5 Pro, 24GB RAM, 1TB SSD, SD card slot, and Thunderbolt 5"
+      ],
+      "cons": [
+        "Costs $690 more than the non-touch 14\" M5 Pro ($2,199) for identical speed — minimal holiday discounts so far"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 2889,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "$10 off Apple MSRP",
+          "url": "https://www.amazon.com/dp/B0HPMG3RWW"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 2899,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "In stock at MSRP — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-with-proled-xdr-touch-display-m5-pro-chip-with-15-core-cpu-24gb-memory-1tb-ssd-space-black/JJGCQPJRKV"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 2899,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro-proled-xdr/14-inch-space-black-standard-display-apple-m5-pro-chip-15-core-cpu-16-core-gpu-24gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 2889]
+      ]
+    },
+    {
+      "id": "mbp16-proled-m5pro18-24-1tb",
+      "name": "16\" MacBook Pro PROLED Touch (M5 Pro)",
+      "short_label": "16\" PROLED M5 Pro",
+      "lineup": "MacBook Pro PROLED Touch",
+      "year": 2026,
+      "editorial_badge": "$300 Off OLED Touch",
+      "chip_key": "M5 Pro (18-core)",
+      "chip_family": "M5 Pro",
+      "ram_gb": 24,
+      "storage_gb": 1000,
+      "apple_msrp": 3399,
+      "best_color": "Silver",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 16.3,
+        "panel": "PROLED XDR (Touch)",
+        "res": "3472×2266",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 2000,
+        "touch": true
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 5",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 100,
+      "battery_video_h": 24,
+      "battery_web_h": 17,
+      "weight_lb": 4.0,
+      "thickness_in": 0.63,
+      "speakers": 6,
+      "camera": "12MP Center Stage (Dynamic Island)",
+      "pros": [
+        "$300 off Apple's brand-new Oct 2026 16.3\" tandem-OLED touchscreen Pro",
+        "Drops weight to 4.0 lb (0.7 lb lighter than standard 16\" Pro) with 24-hour battery"
+      ],
+      "cons": [
+        "Still $400 more than the standard 16\" M5 Pro ($2,699) for the same processing speed"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 3099,
+          "color": "Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $300 off Apple MSRP ($3,149 Space Black)",
+          "url": "https://www.amazon.com/dp/B0HPM9B9Q4"
+        },
+        {
+          "retailer": "bh",
+          "retailer_name": "B&H Photo",
+          "price": 3099,
+          "color": "Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Matches Amazon at $300 off ($3,149 Space Black)",
+          "url": "https://www.bhphotovideo.com/c/buy/macbook-pro/ci/29069"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 3399,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "At MSRP — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-16-inch-laptop-with-proled-xdr-touch-display-m5-pro-chip-with-18-core-cpu-24gb-memory-1tb-ssd-space-black/JJGCQPJKPC"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 3399,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro-proled-xdr/16-inch-space-black-standard-display-apple-m5-pro-chip-18-core-cpu-20-core-gpu-24gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 3099]
+      ]
+    },
+    {
+      "id": "mbp16-proled-m5pro18-48-1tb",
+      "name": "16\" MacBook Pro PROLED Touch (M5 Pro)",
+      "short_label": "16\" PROLED 48GB",
+      "lineup": "MacBook Pro PROLED Touch",
+      "year": 2026,
+      "chip_key": "M5 Pro (18-core)",
+      "chip_family": "M5 Pro",
+      "ram_gb": 48,
+      "storage_gb": 1000,
+      "apple_msrp": 3999,
+      "best_color": "Space Black",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 16.3,
+        "panel": "PROLED XDR (Touch)",
+        "res": "3472×2266",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 2000,
+        "touch": true
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 5",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 100,
+      "battery_video_h": 24,
+      "battery_web_h": 17,
+      "weight_lb": 4.0,
+      "thickness_in": 0.63,
+      "speakers": 6,
+      "camera": "12MP Center Stage (Dynamic Island)",
+      "pros": [
+        "16.3\" PROLED touchscreen + 48GB unified RAM at 4.0 lb",
+        "$200 off at B&H Photo"
+      ],
+      "cons": [
+        "Very steep $3,799–$3,999 price tag"
+      ],
+      "offers": [
+        {
+          "retailer": "bh",
+          "retailer_name": "B&H Photo",
+          "price": 3799,
+          "color": "Space Black",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $200 off Apple MSRP",
+          "url": "https://www.bhphotovideo.com/c/buy/macbook-pro/ci/29069"
+        },
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 3949,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $50 off MSRP",
+          "url": "https://www.amazon.com/dp/B0HPMGJJVT"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 3999,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "At MSRP — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-16-inch-laptop-with-proled-xdr-touch-display-m5-pro-chip-with-18-core-cpu-48gb-memory-1tb-ssd-space-black/JJGCQS3LLC"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 3999,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro-proled-xdr/16-inch-space-black-standard-display-apple-m5-pro-chip-18-core-cpu-20-core-gpu-24gb-memory-1tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 3799]
+      ]
+    },
+    {
+      "id": "mbp16-proled-m5max40-48-2tb",
+      "name": "16\" MacBook Pro PROLED Touch (M5 Max 40C)",
+      "short_label": "16\" PROLED Max",
+      "lineup": "MacBook Pro PROLED Touch",
+      "year": 2026,
+      "chip_key": "M5 Max (40-core GPU)",
+      "chip_family": "M5 Max",
+      "ram_gb": 48,
+      "storage_gb": 2000,
+      "apple_msrp": 5399,
+      "best_color": "Silver",
+      "active_cooling": true,
+      "touch_id": true,
+      "display": {
+        "size": 16.3,
+        "panel": "PROLED XDR (Touch)",
+        "res": "3472×2266",
+        "hz": 120,
+        "nits": 1000,
+        "peak_nits": 2000,
+        "touch": true
+      },
+      "ports": {
+        "thunderbolt": "3× Thunderbolt 5",
+        "hdmi": true,
+        "sdxc": true,
+        "magsafe": true
+      },
+      "wireless": "Wi-Fi 7 · Bluetooth 6",
+      "battery_wh": 100,
+      "battery_video_h": 22,
+      "battery_web_h": 15,
+      "weight_lb": 4.1,
+      "thickness_in": 0.63,
+      "speakers": 6,
+      "camera": "12MP Center Stage (Dynamic Island)",
+      "pros": [
+        "Apple's ultimate flagship MacBook — 40-core GPU, 614GB/s bandwidth, 48GB RAM, 2TB SSD, 16.3\" OLED touch",
+        "$327 off Apple MSRP at Amazon"
+      ],
+      "cons": [
+        "Over $5,000 — built for film studios and AI engineers, not needed for hunting videos"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 5072,
+          "color": "Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $327 off Apple MSRP",
+          "url": "https://www.amazon.com/dp/B0HPMBX9Y2"
+        },
+        {
+          "retailer": "bh",
+          "retailer_name": "B&H Photo",
+          "price": 5079,
+          "color": "Silver",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $320 with free 1–2 day shipping",
+          "url": "https://www.bhphotovideo.com/c/buy/macbook-pro/ci/29069"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 5399,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "At MSRP — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-16-inch-laptop-with-proled-xdr-touch-display-m5-max-chip-with-18-core-cpu-48gb-memory-2tb-ssd-space-black/JJGCQPJZ5K"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 5399,
+          "color": "Space Black / Silver",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro-proled-xdr/16-inch-space-black-standard-display-apple-m5-max-chip-18-core-cpu-40-core-gpu-48gb-memory-2tb-storage"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 5072]
+      ]
+    },
+    {
+      "id": "mbneo-a18pro-8-256",
+      "name": "13\" MacBook Neo (A18 Pro)",
+      "short_label": "MacBook Neo 256GB",
+      "lineup": "MacBook Neo",
+      "year": 2026,
+      "chip_key": "A18 Pro",
+      "chip_family": "A18 Pro",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "apple_msrp": 699,
+      "best_color": "Indigo / Silver / Blush / Citrus",
+      "active_cooling": false,
+      "touch_id": false,
+      "display": {
+        "size": 13.0,
+        "panel": "Liquid Retina",
+        "res": "2408×1506",
+        "hz": 60,
+        "nits": 500,
+        "peak_nits": 500,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "2× USB-C",
+        "hdmi": false,
+        "sdxc": false,
+        "magsafe": false
+      },
+      "wireless": "Wi-Fi 6E · Bluetooth 5.3",
+      "battery_wh": 45,
+      "battery_video_h": 16,
+      "battery_web_h": 13,
+      "weight_lb": 2.7,
+      "thickness_in": 0.45,
+      "speakers": 4,
+      "camera": "1080p FaceTime HD",
+      "pros": [
+        "Lowest-priced new Mac Apple sells ($649.99 on Amazon)",
+        "Light 2.7 lb aluminum build with 500-nit screen for web & basic docs"
+      ],
+      "cons": [
+        "Only 8GB fixed RAM and iPhone A18 Pro chip — not recommended for video editing",
+        "256GB SSD fills very fast; base model lacks Touch ID"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 649.99,
+          "color": "All 4 finishes",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $49.01 off Apple MSRP",
+          "url": "https://www.amazon.com/s?k=Apple+MacBook+Neo+256GB"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 699,
+          "color": "Blush / Silver / Indigo / Citrus",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "In stock at MSRP — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-neo-13-inch-laptop-a18-pro-chip-with-6core-cpu-and-5core-gpu-8gb-memory-256gb-ssd-blush/JJGCQYXQ58"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 699,
+          "color": "Silver / Indigo / Blush / Citrus",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-neo/silver-256gb"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 649.99]
+      ]
+    },
+    {
+      "id": "mbneo-a18pro-8-512",
+      "name": "13\" MacBook Neo (A18 Pro, Touch ID)",
+      "short_label": "MacBook Neo 512GB",
+      "lineup": "MacBook Neo",
+      "year": 2026,
+      "chip_key": "A18 Pro",
+      "chip_family": "A18 Pro",
+      "ram_gb": 8,
+      "storage_gb": 512,
+      "apple_msrp": 799,
+      "best_color": "Silver / Indigo / Blush / Citrus",
+      "active_cooling": false,
+      "touch_id": true,
+      "display": {
+        "size": 13.0,
+        "panel": "Liquid Retina",
+        "res": "2408×1506",
+        "hz": 60,
+        "nits": 500,
+        "peak_nits": 500,
+        "touch": false
+      },
+      "ports": {
+        "thunderbolt": "2× USB-C",
+        "hdmi": false,
+        "sdxc": false,
+        "magsafe": false
+      },
+      "wireless": "Wi-Fi 6E · Bluetooth 5.3",
+      "battery_wh": 45,
+      "battery_video_h": 16,
+      "battery_web_h": 13,
+      "weight_lb": 2.7,
+      "thickness_in": 0.45,
+      "speakers": 4,
+      "camera": "1080p FaceTime HD",
+      "pros": [
+        "Adds Touch ID and 512GB SSD under $750 on Amazon",
+        "Great budget starter Mac for basic web & documents"
+      ],
+      "cons": [
+        "Still limited to 8GB fixed RAM and phone-class A18 Pro chip — spend $300 more for the 13\" M5 Air ($1,049) with 16GB RAM"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "retailer_name": "Amazon",
+          "price": 749.99,
+          "color": "All 4 finishes",
+          "in_stock": true,
+          "verification_method": "tracker-dec6",
+          "checked_at": "2026-12-06T12:00:00Z",
+          "note": "Save $49.01 off Apple MSRP",
+          "url": "https://www.amazon.com/s?k=Apple+MacBook+Neo+512GB"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 799,
+          "color": "Silver / Blush / Indigo / Citrus",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:40:00Z",
+          "note": "In stock at MSRP — sold & shipped by Best Buy",
+          "url": "https://www.bestbuy.com/product/apple-macbook-neo-13-inch-laptop-a18-pro-chip-with-6core-cpu-and-5core-gpu-8gb-memory-512gb-ssd-silver/JJGCQYX92P"
+        },
+        {
+          "retailer": "apple",
+          "retailer_name": "Apple Store",
+          "price": 799,
+          "color": "Silver / Indigo / Blush / Citrus",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-06T22:35:00Z",
+          "note": "Official US MSRP",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-neo/silver-512gb"
+        }
+      ],
+      "history": [
+        ["2026-12-06", 749.99]
+      ]
+    }
+  ]
+}

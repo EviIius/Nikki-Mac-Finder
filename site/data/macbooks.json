@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T01:58:00Z",
-  "prices_as_of": "2026-12-11T01:58:00Z",
+  "generated_at": "2026-12-11T14:15:00Z",
+  "prices_as_of": "2026-12-11T14:15:00Z",
   "scrape": {
     "mode": "browser-live-only",
     "method": "100% live browser-verified exact product listings (Best Buy, Amazon M5 Air, Expercom, Abt Electronics, Apple Store US). Zero third-party trackers or category-page links.",
@@ -17,32 +17,32 @@
     {
       "name": "Best Buy",
       "status": "live",
-      "badge": "Live Verified Dec 10",
-      "note": "27 brand-new in-stock MacBooks sold & shipped by Best Buy verified live on bestbuy.com with exact SKU product links ($50–$500 Holiday Deals)."
+      "badge": "Live Verified Dec 11",
+      "note": "25 brand-new MacBooks verified live on bestbuy.com (21 in stock sold & shipped by Best Buy, 4 unavailable online; Holiday Deals rolling to Gift-Ready Deals Dec 11 with $150–$500 off select M5/M6 Pros & M5 Airs, while M6 24GB/1TB, 15\" M5 Air 512GB, and MacBook Neo reverted to MSRP)."
     },
     {
       "name": "Expercom (Apple Premier Partner)",
       "status": "live",
-      "badge": "Live Verified Dec 10",
-      "note": "29+ brand-new in-stock MacBook Air, M6 Pro, M5 Pro, M5 Max, and PROLED XDR Touch configs verified live with exact variant URLs ($60–$260 off Apple MSRP, ships 2–4 days)."
+      "badge": "Live Verified Dec 11",
+      "note": "18 brand-new MacBook Air, M6 Pro, M5 Pro, M5 Max, and PROLED XDR Touch configs verified live with exact variant URLs (17 in stock shipping 2–4 days, 1 backordered 1–3 weeks; $60–$260 off Apple MSRP)."
     },
     {
       "name": "Abt Electronics (Authorized Reseller)",
       "status": "live",
-      "badge": "Live Verified Dec 10",
-      "note": "65 brand-new in-stock MacBooks verified live with exact product URLs & Apple part numbers ($65–$270 off select Air, M6 Pro, M5 Pro/Max & PROLED models)."
+      "badge": "Live Verified Dec 11",
+      "note": "22 brand-new MacBooks verified live with exact product URLs & Apple part numbers (20 in stock Add-to-Cart, 2 Call-to-Order; $10–$270 off select Air, M6 Pro, M5 Pro/Max & PROLED models)."
     },
     {
       "name": "Amazon",
       "status": "live",
-      "badge": "Live Verified Dec 10 (M5 Air Only)",
-      "note": "All 6 M5 MacBook Air configurations (16 exact ASINs, $300–$400 off Apple) verified live on amazon.com on Dec 10. Amazon restricted automated MacBook Pro & secondary searches, so unverified Pro/Neo offers remain excluded."
+      "badge": "Verified Dec 10 (Dec 11 Restricted)",
+      "note": "All 6 M5 MacBook Air configurations ($300–$400 off Apple) verified live on Dec 10 are preserved; Dec 11 automated check hit Amazon's \"Continue shopping\" bot gate and stopped immediately without bypassing."
     },
     {
       "name": "Apple Store US",
       "status": "live",
-      "badge": "Live MSRP Verified Dec 10",
-      "note": "Official December 2026 US MSRP (unchanged Dec 10) and exact pre-selected RAM/SSD/chip configurator URLs verified live on apple.com."
+      "badge": "Live MSRP Verified Dec 11",
+      "note": "All 23 official December 2026 US MSRP configurator URLs verified live & orderable on apple.com on Dec 11."
     },
     {
       "name": "B&H Photo, Adorama, Micro Center, Target, Walmart, P.C. Richard, Costco",
@@ -102,17 +102,6 @@
       ],
       "offers": [
         {
-          "retailer": "bestbuy",
-          "retailer_name": "Best Buy",
-          "price": 2049,
-          "color": "Space Black",
-          "in_stock": true,
-          "verification_method": "browser-live",
-          "checked_at": "2026-12-06T22:40:00Z",
-          "note": "Cyber Week Deal (Save $150) — sold & shipped by Best Buy (Silver is $2,199)",
-          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m6-chip-with-12-core-cpu-and-12-core-gpu-24gb-memory-1tb-ssd-space-black/JJGCQYKX3Q"
-        },
-        {
           "retailer": "abt",
           "retailer_name": "Abt Electronics",
           "price": 2089,
@@ -135,6 +124,17 @@
           "url": "https://expercom.com/products/14-inch-macbook-pro-m6-12-core-cpu-12-core-gpu-24gb-memory-1tb-storage-standard-glass-space-black?variant=69486599634978"
         },
         {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 2199,
+          "color": "Space Black",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-11T14:15:00Z",
+          "note": "Sold by Best Buy · Brand New · In stock at MSRP (Holiday Deal ended Dec 11)",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m6-chip-with-12-core-cpu-and-12-core-gpu-24gb-memory-1tb-ssd-space-black/JJGCQYKX3Q"
+        },
+        {
           "retailer": "apple",
           "retailer_name": "Apple Store",
           "price": 2199,
@@ -150,6 +150,10 @@
         [
           "2026-12-06",
           2049
+        ],
+        [
+          "2026-12-11",
+          2089
         ]
       ]
     },
@@ -202,17 +206,6 @@
       ],
       "offers": [
         {
-          "retailer": "bestbuy",
-          "retailer_name": "Best Buy",
-          "price": 2249,
-          "color": "Space Black / Silver",
-          "in_stock": true,
-          "verification_method": "browser-live",
-          "checked_at": "2026-12-11T01:58:00Z",
-          "note": "Sold by Best Buy · Brand New · Save $250 Holiday Deal",
-          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m5-pro-chip-with-15-core-cpu-and-16-core-gpu-24gb-memory-1tb-ssd-space-black/JJGCQLZV5J"
-        },
-        {
           "retailer": "abt",
           "retailer_name": "Abt Electronics",
           "price": 2374,
@@ -222,6 +215,17 @@
           "checked_at": "2026-12-06T23:22:00Z",
           "note": "Save $125 — MGDN4LL/A in stock",
           "url": "https://www.abt.com/Apple-MacBook-Pro-Laptop-14.2-Inch-M5-Pro-Chip-15-Core-CPU-16-Core-GPU-24GB-RAM-1TB-SSD-in-Silver-MGDN4LLA/p/240247.html"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 2249,
+          "color": "Space Black / Silver",
+          "in_stock": false,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-11T14:15:00Z",
+          "note": "Sold by Best Buy · Currently Unavailable online ($2,249 Holiday Deal; marketplace/open-box only)",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m5-pro-chip-with-15-core-cpu-and-16-core-gpu-24gb-memory-1tb-ssd-space-black/JJGCQLZV5J"
         },
         {
           "retailer": "apple",
@@ -243,6 +247,10 @@
         [
           "2026-12-10",
           2249
+        ],
+        [
+          "2026-12-11",
+          2374
         ]
       ]
     },
@@ -317,17 +325,6 @@
           "url": "https://www.bestbuy.com/product/apple-macbook-air-15-inch-laptop-m5-chip-with-10-core-cpu-and-10-core-gpu-16gb-memory-1tb-ssd-midnight/JJGCQLKHCJ"
         },
         {
-          "retailer": "abt",
-          "retailer_name": "Abt Electronics",
-          "price": 1709,
-          "color": "Sky Blue / Starlight",
-          "in_stock": true,
-          "verification_method": "browser-live",
-          "checked_at": "2026-12-06T23:22:00Z",
-          "note": "Authorized Apple Reseller · Brand New In Stock · Save $90 (Sky Blue & Starlight)",
-          "url": "https://www.abt.com/Apple-MacBook-Air-Laptop-15.3-Inch-M5-Chip-10-Core-CPU-10-Core-GPU-16GB-RAM-1TB-SSD-in-Sky-Blue-MDVT4LLA/p/240245.html"
-        },
-        {
           "retailer": "expercom",
           "retailer_name": "Expercom",
           "price": 1709,
@@ -337,6 +334,17 @@
           "verification_method": "browser-live",
           "note": "Apple Premier Partner · Brand New In Stock (ships 2–4 days) · Save $90",
           "checked_at": "2026-12-11T01:58:00Z"
+        },
+        {
+          "retailer": "abt",
+          "retailer_name": "Abt Electronics",
+          "price": 1799,
+          "color": "Sky Blue / Starlight",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-11T14:15:00Z",
+          "note": "Authorized Apple Reseller · Brand New In Stock at MSRP",
+          "url": "https://www.abt.com/Apple-MacBook-Air-Laptop-15.3-Inch-M5-Chip-10-Core-CPU-10-Core-GPU-16GB-RAM-1TB-SSD-in-Sky-Blue-MDVT4LLA/p/240245.html"
         },
         {
           "retailer": "apple",
@@ -444,12 +452,12 @@
         {
           "retailer": "abt",
           "retailer_name": "Abt Electronics",
-          "price": 1899,
+          "price": 1999,
           "color": "Silver / Starlight / Sky Blue",
           "in_stock": true,
           "verification_method": "browser-live",
-          "checked_at": "2026-12-06T23:22:00Z",
-          "note": "Save $100 — MDVC4LL/A in stock",
+          "checked_at": "2026-12-11T14:15:00Z",
+          "note": "Authorized Apple Reseller · Brand New In Stock at MSRP",
           "url": "https://www.abt.com/Apple-MacBook-Air-Laptop-15.3-Inch-M5-Chip-10-Core-CPU-10-Core-GPU-24GB-RAM-1TB-SSD-in-Silver-MDVC4LLA/p/240237.html"
         },
         {
@@ -734,17 +742,6 @@
           "url": "https://www.amazon.com/dp/B0GR1JTFP8"
         },
         {
-          "retailer": "bestbuy",
-          "retailer_name": "Best Buy",
-          "price": 999,
-          "color": "Midnight",
-          "in_stock": true,
-          "verification_method": "browser-live",
-          "checked_at": "2026-12-11T01:58:00Z",
-          "note": "Sold by Best Buy · Brand New · Save $300 Holiday Deal",
-          "url": "https://www.bestbuy.com/product/apple-macbook-air-13-inch-laptop-m5-chip-with-10-core-cpu-and-8-core-gpu-16gb-memory-512gb-ssd-midnight/JJGCQLKXL7"
-        },
-        {
           "retailer": "abt",
           "retailer_name": "Abt Electronics",
           "price": 1234,
@@ -765,6 +762,17 @@
           "checked_at": "2026-12-06T23:20:00Z",
           "note": "Save $60 — in stock (ships 2–4 days)",
           "url": "https://expercom.com/products/13-inch-macbook-air-m5-10-core-cpu-8-core-gpu-16gb-memory-512gb-storage-midnight?variant=67662929297442"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 999,
+          "color": "Midnight",
+          "in_stock": false,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-11T14:15:00Z",
+          "note": "Sold by Best Buy · Currently Unavailable for Brand New ($999 Holiday Deal; Open-Box Only)",
+          "url": "https://www.bestbuy.com/product/apple-macbook-air-13-inch-laptop-m5-chip-with-10-core-cpu-and-8-core-gpu-16gb-memory-512gb-ssd-midnight/JJGCQLKXL7"
         },
         {
           "retailer": "apple",
@@ -1066,10 +1074,10 @@
           "retailer_name": "Abt Electronics",
           "price": 1999,
           "color": "Midnight / Sky Blue",
-          "in_stock": true,
+          "in_stock": false,
           "verification_method": "browser-live",
-          "checked_at": "2026-12-06T23:22:00Z",
-          "note": "Custom-order 32GB/1TB config (Z1L8000KL) in stock",
+          "checked_at": "2026-12-11T14:15:00Z",
+          "note": "Custom-order 32GB/1TB config (Z1L8000KL) · Call to Order",
           "url": "https://www.abt.com/Apple-MacBook-Air-Laptop-13.6-Inch-M5-Chip-10-Core-CPU-10-Core-GPU-32GB-RAM-1TB-SSD-in-Midnight-Z1L8000KL/p/240853.html"
         }
       ],
@@ -1137,26 +1145,15 @@
           "url": "https://www.amazon.com/dp/B0GR114BV7"
         },
         {
-          "retailer": "bestbuy",
-          "retailer_name": "Best Buy",
-          "price": 1199,
-          "color": "Midnight / Sky Blue",
-          "in_stock": true,
-          "verification_method": "browser-live",
-          "checked_at": "2026-12-11T01:58:00Z",
-          "note": "Sold by Best Buy · Brand New · Save $300 Holiday Deal",
-          "url": "https://www.bestbuy.com/product/apple-macbook-air-15-inch-laptop-m5-chip-with-10-core-cpu-and-10-core-gpu-16gb-memory-512gb-ssd-midnight/JJGCQLKQL9"
-        },
-        {
           "retailer": "abt",
           "retailer_name": "Abt Electronics",
           "price": 1424,
-          "color": "Midnight / Silver / Starlight",
+          "color": "Starlight",
           "in_stock": true,
           "verification_method": "browser-live",
-          "checked_at": "2026-12-06T23:22:00Z",
-          "note": "Save $75 — MDVH4LL/A in stock",
-          "url": "https://www.abt.com/Apple-MacBook-Air-Laptop-15.3-Inch-M5-Chip-10-Core-CPU-10-Core-GPU-16GB-RAM-512GB-SSD-in-Midnight-MDVH4LLA/p/240241.html"
+          "checked_at": "2026-12-11T14:15:00Z",
+          "note": "Authorized Apple Reseller · Save $75 — Starlight MDVD4LL/A in stock (Midnight/Silver/Sky Blue $1,499)",
+          "url": "https://www.abt.com/Apple-MacBook-Air-Laptop-15.3-Inch-M5-Chip-10-Core-CPU-10-Core-GPU-16GB-RAM-512GB-SSD-in-Starlight-MDVD4LLA/p/240238.html"
         },
         {
           "retailer": "expercom",
@@ -1168,6 +1165,17 @@
           "checked_at": "2026-12-06T23:20:00Z",
           "note": "Save $70 — in stock (ships 2–4 days)",
           "url": "https://expercom.com/products/15-inch-macbook-air-m5-10-core-cpu-10-core-gpu-16gb-memory-512gb-storage-sky-blue?variant=67871004885026"
+        },
+        {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 1499,
+          "color": "Midnight / Sky Blue",
+          "in_stock": true,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-11T14:15:00Z",
+          "note": "Sold by Best Buy · Brand New · In stock at MSRP (Holiday Deal ended Dec 11)",
+          "url": "https://www.bestbuy.com/product/apple-macbook-air-15-inch-laptop-m5-chip-with-10-core-cpu-and-10-core-gpu-16gb-memory-512gb-ssd-midnight/JJGCQLKQL9"
         },
         {
           "retailer": "apple",
@@ -1305,10 +1313,10 @@
           "retailer_name": "Best Buy",
           "price": 1849,
           "color": "Space Black / Silver",
-          "in_stock": true,
+          "in_stock": false,
           "verification_method": "browser-live",
-          "checked_at": "2026-12-06T22:40:00Z",
-          "note": "Cyber Week Deal (Save $150; discontinued on Apple.com) — same price as newer M6 at Best Buy",
+          "checked_at": "2026-12-11T14:15:00Z",
+          "note": "Sold by Best Buy · Currently Unavailable online ($1,849 Gift Ready Deal; limited local pickup only)",
           "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m5-chip-with-10-core-cpu-and-10-core-gpu-16gb-memory-1tb-ssd-space-black/JJGCQL8L2P"
         }
       ],
@@ -1528,17 +1536,6 @@
       ],
       "offers": [
         {
-          "retailer": "bestbuy",
-          "retailer_name": "Best Buy",
-          "price": 2799,
-          "color": "Space Black / Silver",
-          "in_stock": true,
-          "verification_method": "browser-live",
-          "checked_at": "2026-12-06T22:40:00Z",
-          "note": "Cyber Week Deal (Save $400) — sold & shipped by Best Buy",
-          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m5-pro-chip-with-18-core-cpu-and-20-core-gpu-24gb-memory-2tb-ssd-space-black/JJGCQL47Q5"
-        },
-        {
           "retailer": "abt",
           "retailer_name": "Abt Electronics",
           "price": 3039,
@@ -1561,6 +1558,17 @@
           "checked_at": "2026-12-11T01:58:00Z"
         },
         {
+          "retailer": "bestbuy",
+          "retailer_name": "Best Buy",
+          "price": 2799,
+          "color": "Space Black / Silver",
+          "in_stock": false,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-11T14:15:00Z",
+          "note": "Sold by Best Buy · Currently Unavailable online ($2,799 Holiday Deal)",
+          "url": "https://www.bestbuy.com/product/apple-macbook-pro-14-inch-laptop-m5-pro-chip-with-18-core-cpu-and-20-core-gpu-24gb-memory-2tb-ssd-space-black/JJGCQL47Q5"
+        },
+        {
           "retailer": "apple",
           "retailer_name": "Apple Store",
           "price": 3199,
@@ -1576,6 +1584,10 @@
         [
           "2026-12-06",
           2799
+        ],
+        [
+          "2026-12-11",
+          3039
         ]
       ]
     },
@@ -1638,17 +1650,6 @@
           "url": "https://www.bestbuy.com/product/apple-macbook-pro-16-inch-laptop-m5-pro-chip-with-18-core-cpu-and-20-core-gpu-24gb-memory-1tb-ssd-space-black/JJGCQLZWR4"
         },
         {
-          "retailer": "abt",
-          "retailer_name": "Abt Electronics",
-          "price": 2849,
-          "color": "Space Black / Silver",
-          "in_stock": true,
-          "verification_method": "browser-live",
-          "checked_at": "2026-12-06T23:22:00Z",
-          "note": "Save $150 — MGEA4LL/A in stock",
-          "url": "https://www.abt.com/Apple-MacBook-Pro-Laptop-16.2-Inch-M5-Pro-Chip-18-Core-CPU-20-Core-GPU-24GB-RAM-1TB-SSD-in-Space-Black-MGEA4LLA/p/240257.html"
-        },
-        {
           "retailer": "expercom",
           "retailer_name": "Expercom",
           "price": 2859,
@@ -1658,6 +1659,17 @@
           "checked_at": "2026-12-06T23:20:00Z",
           "note": "Save $140 — in stock (ships 2–4 days)",
           "url": "https://expercom.com/products/16-inch-macbook-pro-m5-pro-18-core-cpu-20-core-gpu-24gb-memory-1tb-storage-standard-glass-space-black?variant=69541353029666"
+        },
+        {
+          "retailer": "abt",
+          "retailer_name": "Abt Electronics",
+          "price": 2849,
+          "color": "Space Black / Silver",
+          "in_stock": false,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-11T14:15:00Z",
+          "note": "Save $150 — MGEA4LL/A Call to Order (Best Buy $2,749 & Expercom $2,859 in stock)",
+          "url": "https://www.abt.com/Apple-MacBook-Pro-Laptop-16.2-Inch-M5-Pro-Chip-18-Core-CPU-20-Core-GPU-24GB-RAM-1TB-SSD-in-Space-Black-MGEA4LLA/p/240257.html"
         },
         {
           "retailer": "apple",
@@ -2208,17 +2220,6 @@
           "url": "https://www.abt.com/Apple-MacBook-Pro-Laptop-with-16.3-Inch-PROLED-XDR-Display-M5-Pro-Chip-18-Core-CPU-20-Core-GPU-48GB-RAM-1TB-SSD-in-Space-Black-MMFA4LLA/p/253103.html"
         },
         {
-          "retailer": "expercom",
-          "retailer_name": "Expercom",
-          "price": 3809,
-          "color": "Space Black / Silver",
-          "in_stock": true,
-          "verification_method": "browser-live",
-          "checked_at": "2026-12-06T23:20:00Z",
-          "note": "Save $190 — in stock (ships 2–4 days)",
-          "url": "https://expercom.com/products/16-inch-macbook-pro-with-proled-xdr-display-m5-pro-18-core-cpu-20-core-gpu-48gb-memory-1tb-storage-standard-glass-space-black?variant=69510756991010"
-        },
-        {
           "retailer": "bestbuy",
           "retailer_name": "Best Buy",
           "price": 3999,
@@ -2228,6 +2229,17 @@
           "checked_at": "2026-12-06T22:40:00Z",
           "note": "In stock at MSRP — sold & shipped by Best Buy",
           "url": "https://www.bestbuy.com/product/apple-macbook-pro-16-inch-laptop-with-proled-xdr-touch-display-m5-pro-chip-with-18-core-cpu-48gb-memory-1tb-ssd-space-black/JJGCQS3LLC"
+        },
+        {
+          "retailer": "expercom",
+          "retailer_name": "Expercom",
+          "price": 3809,
+          "color": "Space Black / Silver",
+          "in_stock": false,
+          "verification_method": "browser-live",
+          "checked_at": "2026-12-11T14:15:00Z",
+          "note": "Apple Premier Partner · Save $190 — Backordered (ships 1–3 weeks); Abt $3,799 in stock",
+          "url": "https://expercom.com/products/16-inch-macbook-pro-with-proled-xdr-display-m5-pro-18-core-cpu-20-core-gpu-48gb-memory-1tb-storage-standard-glass-space-black?variant=69510756991010"
         },
         {
           "retailer": "apple",
@@ -2497,12 +2509,12 @@
         {
           "retailer": "bestbuy",
           "retailer_name": "Best Buy",
-          "price": 649,
+          "price": 699,
           "color": "Blush / Silver / Indigo / Citrus",
           "in_stock": true,
           "verification_method": "browser-live",
-          "checked_at": "2026-12-11T01:58:00Z",
-          "note": "Sold by Best Buy · Brand New · Save $50 Holiday Deal",
+          "checked_at": "2026-12-11T14:15:00Z",
+          "note": "Sold by Best Buy · Brand New · In stock at MSRP (Holiday Deal ended Dec 11)",
           "url": "https://www.bestbuy.com/product/apple-macbook-neo-13-inch-laptop-a18-pro-chip-with-6core-cpu-and-5core-gpu-8gb-memory-256gb-ssd-blush/JJGCQYXQ58"
         },
         {
@@ -2525,6 +2537,10 @@
         [
           "2026-12-10",
           649
+        ],
+        [
+          "2026-12-11",
+          699
         ]
       ]
     },
@@ -2576,12 +2592,12 @@
         {
           "retailer": "bestbuy",
           "retailer_name": "Best Buy",
-          "price": 749,
+          "price": 799,
           "color": "Blush / Silver / Indigo / Citrus",
           "in_stock": true,
           "verification_method": "browser-live",
-          "checked_at": "2026-12-11T01:58:00Z",
-          "note": "Sold by Best Buy · Brand New · Save $50 Holiday Deal",
+          "checked_at": "2026-12-11T14:15:00Z",
+          "note": "Sold by Best Buy · Brand New · In stock at MSRP (Holiday Deal ended Dec 11)",
           "url": "https://www.bestbuy.com/product/apple-macbook-neo-13-inch-laptop-a18-pro-chip-with-6core-cpu-and-5core-gpu-8gb-memory-512gb-ssd-blush/JJGCQYXHHC"
         },
         {
@@ -2604,6 +2620,10 @@
         [
           "2026-12-10",
           749
+        ],
+        [
+          "2026-12-11",
+          799
         ]
       ]
     }

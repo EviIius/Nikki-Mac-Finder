@@ -787,7 +787,7 @@ function renderCompare() {
 
   if (!a || !b) {
     const pairs = [
-      ['mbp14-m6-24-1tb', 'mbp14-m5pro15-24-1tb', 'M6 (24GB/1TB) vs M5 Pro (24GB/1TB) — is Pro worth +$200?'],
+      ['mbp14-m6-24-1tb', 'mbp14-m5pro15-24-1tb', 'M6 (24GB/1TB, $2,089) vs M5 Pro (24GB/1TB, $2,374) — is Pro worth +$285?'],
       ['mba15-m5-24-1tb', 'mbp14-m6-24-1tb', '15" Air M5 (24GB) vs 14" Pro M6 (24GB) — big screen vs Pro screen + SD slot'],
       ['mba15-m5-16-1tb', 'mba15-m5-24-1tb', '15" Air 16GB/1TB ($1,499) vs 24GB/1TB ($1,699) — is 24GB RAM worth +$200?'],
       ['mbp14-m5pro15-24-1tb', 'mbp16-m5pro18-24-1tb', '14" M5 Pro vs 16" M5 Pro — portable vs giant timeline screen'],
